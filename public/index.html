@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Equipment Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<form id="login" hidden>
+  <h1>Equipment Tracker</h1>
+  <input name="username" placeholder="Username" aria-label="Username" required>
+  <input name="password" type="password" placeholder="Password" aria-label="Password" required>
+  <button>Log in</button>
+</form>
+<main id="app" hidden>
+  <header>
+    <h1>Equipment Tracker</h1>
+    <span id="live">Connecting…</span>
+    <button id="logout" class="plain">Log out</button>
+  </header>
+  <form id="item">
+    <input name="name" placeholder="Name, e.g. Thruster 02" aria-label="Name" required>
+    <input name="type" placeholder="Type, e.g. Thruster" aria-label="Type" required>
+    <select name="status" aria-label="Status"></select>
+    <button id="save">Add item</button>
+    <button type="button" id="cancel" class="plain" hidden>Cancel</button>
+  </form>
+  <table>
+    <thead><tr><th>Name</th><th>Type</th><th>Status</th><th></th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+  <p id="empty" hidden>No equipment yet. Add your first item above.</p>
+</main>
+<p id="error" role="alert"></p>
+<script src="app.js"></script>
+</body>
+</html>

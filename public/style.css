@@ -1,0 +1,16 @@
+:root { --sea:#06384a; --foam:#eef6f7; --line:#c5dde1; --accent:#f2b705; }
+body { margin:0 auto; max-width:52rem; padding:1rem; font-family:system-ui,sans-serif; background:var(--foam); color:var(--sea); }
+header, #item { display:flex; flex-wrap:wrap; gap:.5rem; align-items:center; }
+header h1 { margin-right:auto; }
+#login { display:grid; gap:.75rem; max-width:18rem; margin:4rem auto; }
+[hidden] { display:none !important; }
+input, select, button { font:inherit; padding:.5rem .7rem; border:1px solid var(--line); border-radius:4px; }
+button { background:var(--accent); border-color:var(--accent); color:var(--sea); cursor:pointer; }
+button.plain { background:none; border-color:var(--line); }
+table { width:100%; margin-top:1.5rem; border-collapse:collapse; background:#fff; }
+th, td { padding:.6rem; text-align:left; border-bottom:1px solid var(--line); overflow-wrap:anywhere; }
+td select[data-status=available] { background:#d8f3dc; }
+td select[data-status=in_use] { background:#d6e9ff; }
+td select[data-status=maintenance] { background:#ffedc2; }
+td select[data-status=retired] { background:#e5e5e5; }
+#error { color:#b3261e; }
